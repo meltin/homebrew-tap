@@ -1,6 +1,6 @@
 cask "ripcord" do
-  version "0.9.3"
-  sha256 "04cbe9df0334811e72be74fd51b876bfb08438d68a46f6a055598be2723a3400"
+  version "0.9.4"
+  sha256 "eaddddcb5b5a4c411be39b9a46610e244e585b112e028508e1c4f2f33e57fc59"
 
   url "https://github.com/meltin/ripcord/releases/download/v#{version}/Ripcord.zip"
   name "Ripcord"
